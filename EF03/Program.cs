@@ -10,7 +10,7 @@ internal class Program
 {
     static void Main(string[] args)
     {
-        #region Ingerince Mapp
+        #region Mapping
         //using var context = new CompanyDbContext();
         // var partTime1 = new PartTimeEmployees
         //{
@@ -50,7 +50,7 @@ internal class Program
         ////{
         ////    Console.WriteLine(item);
         ////}
-        #endregion
+        #endregion 
         #region Insertdata&relatedData
         //using var context = new CompanyDbContext();
         //var dept1 = new Department { name = "cs" };
@@ -120,7 +120,7 @@ internal class Program
         //    Console.WriteLine(item);
         //}
 
-        #endregion 
+        #endregion
 
     }
 }
